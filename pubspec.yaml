@@ -1,0 +1,17 @@
+name: toko_sembako
+description: A sample command-line application with basic argument parsing.
+version: 0.0.1
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.13.3
+
+# Add regular dependencies here.
+dependencies:
+  args: ^2.7.0
+  intl: ^0.20.3
+  mysql1: ^0.23.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.34.0
